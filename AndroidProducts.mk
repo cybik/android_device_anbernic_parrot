@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_rg55g1.mk
+    $(LOCAL_DIR)/lineage_parrot.mk
