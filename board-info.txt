@@ -1,1 +1,1 @@
-require board=kalama|odin2portal|Odin2Portal
+require board=parrot|rg55g1|RG55G1

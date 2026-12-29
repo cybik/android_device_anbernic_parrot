@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/ayn/odin2portal
+DEVICE_PATH := device/anbernic/parrot
 
 # Include the common OEM chipset BoardConfig.
 include device/ayn/qcs8550-common/BoardConfigCommon.mk
@@ -12,7 +12,7 @@ include device/ayn/qcs8550-common/BoardConfigCommon.mk
 TARGET_SCREEN_DENSITY := 360
 
 # DTBO
-TARGET_MERGE_DTBOS_WILDCARD := *ayn-odin2-portal*
+TARGET_MERGE_DTBOS_WILDCARD := *anbernic-parrot*
 
 # Properties
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
@@ -23,4 +23,4 @@ TARGET_RECOVERY_DEFAULT_ROTATION := ROTATION_LEFT
 TARGET_RECOVERY_DEFAULT_TOUCH_ROTATION := ROTATION_LEFT
 
 # Include the proprietary files BoardConfig.
-include vendor/ayn/odin2portal/BoardConfigVendor.mk
+include vendor/anbernic/parrot/BoardConfigVendor.mk

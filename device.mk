@@ -41,4 +41,4 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call inherit-product, device/ayn/qcs8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
-$(call inherit-product, vendor/ayn/odin2portal/odin2portal-vendor.mk)
+$(call inherit-product, vendor/anbernic/parrot/parrot-vendor.mk)

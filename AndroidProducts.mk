@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_odin2portal.mk
+    $(LOCAL_DIR)/lineage_rg55g1.mk

@@ -1,9 +1,9 @@
 # Bluetooth
-bluetooth.device.default_name=Odin2 Portal
+bluetooth.device.default_name=RG55 G1
 
 # Display
 debug.sf.ignore_hwc_physical_display_orientation=true
 ro.surface_flinger.primary_display_orientation=ORIENTATION_90
 
 # Graphics
-ro.surface_flinger.game_default_frame_rate_override=165
+ro.surface_flinger.game_default_frame_rate_override=120

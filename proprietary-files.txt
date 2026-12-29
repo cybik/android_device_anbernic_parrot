@@ -1,78 +1,59 @@
-## All proprietary files from this list, unless pinned and noted otherwise, are
-## from Odin2P.20260319.182423
+## All proprietary files from this list, are extracted from a stock RG55 G1 on firmware v3.0.9
 
-# ADSP firmware
-vendor/firmware/adsp.b00
-vendor/firmware/adsp.b01
-vendor/firmware/adsp.b02
-vendor/firmware/adsp.b03
-vendor/firmware/adsp.b04
-vendor/firmware/adsp.b05
-vendor/firmware/adsp.b06
-vendor/firmware/adsp.b07
-vendor/firmware/adsp.b08
-vendor/firmware/adsp.b09
-vendor/firmware/adsp.b10
-vendor/firmware/adsp.b11
-vendor/firmware/adsp.b12
-vendor/firmware/adsp.b13
-vendor/firmware/adsp.b14
-vendor/firmware/adsp.b15
-vendor/firmware/adsp.b16
-vendor/firmware/adsp.b17
-vendor/firmware/adsp.b18
-vendor/firmware/adsp.b19
-vendor/firmware/adsp.b20
-vendor/firmware/adsp.b21
-vendor/firmware/adsp.b22
-vendor/firmware/adsp.b23
-vendor/firmware/adsp.b24
-vendor/firmware/adsp.b25
-vendor/firmware/adsp.b26
-vendor/firmware/adsp.b27
-vendor/firmware/adsp.b28
-vendor/firmware/adsp.b29
-vendor/firmware/adsp.b30
-vendor/firmware/adsp.b31
-vendor/firmware/adsp.b32
-vendor/firmware/adsp.b33
-vendor/firmware/adsp.b34
-vendor/firmware/adsp.b35
-vendor/firmware/adsp.b36
-vendor/firmware/adsp.b37
-vendor/firmware/adsp.b38
-vendor/firmware/adsp.b39
-vendor/firmware/adsp.b40
-vendor/firmware/adsp.b41
-vendor/firmware/adsp.b42
-vendor/firmware/adsp.b43
-vendor/firmware/adsp.b44
-vendor/firmware/adsp.b45
-vendor/firmware/adsp.b46
-vendor/firmware/adsp.b47
-vendor/firmware/adsp.b48
-vendor/firmware/adsp.b49
-vendor/firmware/adsp.b50
-vendor/firmware/adsp.b51
-vendor/firmware/adsp.b52
-vendor/firmware/adsp.b53
-vendor/firmware/adsp.b54
-vendor/firmware/adsp.b55
-vendor/firmware/adsp.b56
-vendor/firmware/adsp.mdt
-vendor/firmware/adsp_dtb.b00
-vendor/firmware/adsp_dtb.b01
-vendor/firmware/adsp_dtb.b02
-vendor/firmware/adsp_dtb.mdt
+# ADSP firmware (found in firmware_mnt - mounted from /dev/block/sdg1 || /dev/block/by-name/modem_a)
+vendor/firmware_mnt/image/adsp.b00
+vendor/firmware_mnt/image/adsp.b01
+vendor/firmware_mnt/image/adsp.b02
+vendor/firmware_mnt/image/adsp.b03
+vendor/firmware_mnt/image/adsp.b04
+vendor/firmware_mnt/image/adsp.b05
+vendor/firmware_mnt/image/adsp.b06
+vendor/firmware_mnt/image/adsp.b07
+vendor/firmware_mnt/image/adsp.b08
+vendor/firmware_mnt/image/adsp.b09
+vendor/firmware_mnt/image/adsp.b10
+vendor/firmware_mnt/image/adsp.b11
+vendor/firmware_mnt/image/adsp.b12
+vendor/firmware_mnt/image/adsp.b13
+vendor/firmware_mnt/image/adsp.b14
+vendor/firmware_mnt/image/adsp.b15
+vendor/firmware_mnt/image/adsp.b16
+vendor/firmware_mnt/image/adsp.b17
+vendor/firmware_mnt/image/adsp.b18
+vendor/firmware_mnt/image/adsp.b19
+vendor/firmware_mnt/image/adsp.b20
+vendor/firmware_mnt/image/adsp.b21
+vendor/firmware_mnt/image/adsp.b22
+vendor/firmware_mnt/image/adsp.b23
+vendor/firmware_mnt/image/adsp.b24
+vendor/firmware_mnt/image/adsp.b25
+vendor/firmware_mnt/image/adsp.b26
+vendor/firmware_mnt/image/adsp.b27
+vendor/firmware_mnt/image/adsp.b28
+vendor/firmware_mnt/image/adsp.b29
+vendor/firmware_mnt/image/adsp.b30
+vendor/firmware_mnt/image/adsp.b31
+vendor/firmware_mnt/image/adsp.b32
+vendor/firmware_mnt/image/adsp.b33
+vendor/firmware_mnt/image/adsp.b34
+vendor/firmware_mnt/image/adsp.b35
+vendor/firmware_mnt/image/adsp.b36
+vendor/firmware_mnt/image/adsp.b37
+vendor/firmware_mnt/image/adsp.b38
+vendor/firmware_mnt/image/adsp.b39
+vendor/firmware_mnt/image/adsp.b40
+vendor/firmware_mnt/image/adsp.b41
+vendor/firmware_mnt/image/adsp.b42
+vendor/firmware_mnt/image/adsp.mdt
 
 # Audio firmware
 vendor/firmware/aw883xx_acf.bin
 
 # Controller firmware
-vendor/firmware/mcuapp_firmware.bin
+#vendor/firmware/mcuapp_firmware.bin
 
-# Display calibration data - From Ayaneo Pocket Evo TKQ1.230811.002/8489
-vendor/etc/display/qdcm_calib_data_ar07_7inch_cmd_mode_dsi_panel.json:vendor/etc/display/qdcm_calib_data_icna3512_amoled_panel_with_DSC.json|433b5d6546e6c8a984fdae9db220cf6a2dc2193e|51c490e53e35e07508f96e957aae91b4d0a833bb
+# Display calibration data - Based on EDID metadata
+vendor/etc/display/qdcm_calib_data_ft8726_fhd_plus_120Hz_Video_panel.json:vendor/etc/display/qdcm_calib_data_ft8726_lcd_video_mode_dsi_focaltech_panel_with_DSC.json|2c5a0837167cf4fe63726fe1313a5627b08850af|532b3e0043a7d95fbdfe86ec12f69775f1c9c5fd
 
 # Sensors
-vendor/etc/sensors/config/kailua_icm426xx_0.json
+vendor/etc/sensors/config/parrot_icm426xx_0.json
